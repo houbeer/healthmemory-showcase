@@ -10,13 +10,15 @@
 
 <p align="center">
   <a href="https://health-memory.org"><b>Website and download</b></a> ·
-  <a href="media/how-it-was-built.mp4"><b>Film: how it was built</b></a> ·
-  <a href="media/demo.mp4"><b>App tour</b></a> ·
+  <a href="#my-part"><b>Film: how it was built</b></a> ·
   <a href="docs/architecture.md"><b>How it works</b></a>
 </p>
 
 <p align="center">
   <img src="media/demo.webp" width="100%" alt="Short film of the app: welcome pages, family, documents, medicines, charts and Arabic">
+</p>
+<p align="center">
+  <sub>A tour of the app. <a href="media/demo.mp4?raw=true">Download the video</a></sub>
 </p>
 
 > This repository presents the project. The source code belongs to a client and is private.
@@ -48,10 +50,10 @@
 The app was built by a team of two for a client. I was responsible for the backend: the database and its access rules, sign-in, file storage and server functions. I also took the app to release: security testing, the production setup, the signed Android build and the website.
 
 <p align="center">
-  <a href="media/how-it-was-built.mp4"><img src="media/how-it-was-built.webp" width="80%" alt="Watch the film: what I built, and how"></a>
+  <img src="media/how-it-was-built.webp" width="100%" alt="Film: the problem, the app, what I built, how it works, and the tests">
 </p>
 <p align="center">
-  <sub>The project in 78 seconds: the problem, the app, what I built and how. No sound.</sub>
+  <sub>The project in 78 seconds: the problem, the app, what I built and how. <a href="media/how-it-was-built.mp4?raw=true">Download in Full HD</a></sub>
 </p>
 
 ## What was hard, and how it was solved
