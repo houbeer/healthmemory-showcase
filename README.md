@@ -22,7 +22,7 @@
 
 ## The app
 
-| | |
+| Part | What it does |
 |---|---|
 | **Family** | One account keeps separate records for each person. Tapping a person changes the whole page to theirs |
 | **Documents** | Photograph or import prescriptions, results and scans, then search or filter them. Scans made offline upload later |
@@ -63,7 +63,7 @@ The app was built by a team of two for a client. I was responsible for the backe
 - **638** automated tests of the app
 - **218** checks of the rules inside the database
 - **32** attack tests, where one invented user tries to reach another's data through the API
-- Tested on a real phone: offline use, large text, landscape and all five languages
+- Tested by hand on a real phone, with offline use, large text and landscape
 
 ## Built with
 
