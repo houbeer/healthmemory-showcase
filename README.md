@@ -10,7 +10,8 @@
 
 <p align="center">
   <a href="https://health-memory.org"><b>Website and download</b></a> ·
-  <a href="media/demo.mp4"><b>Watch the film</b></a> ·
+  <a href="media/how-it-was-built.mp4"><b>Film: how it was built</b></a> ·
+  <a href="media/demo.mp4"><b>App tour</b></a> ·
   <a href="docs/architecture.md"><b>How it works</b></a>
 </p>
 
@@ -46,6 +47,13 @@
 
 The app was built by a team of two for a client. I was responsible for the backend: the database and its access rules, sign-in, file storage and server functions. I also took the app to release: security testing, the production setup, the signed Android build and the website.
 
+<p align="center">
+  <a href="media/how-it-was-built.mp4"><img src="media/how-it-was-built.webp" width="80%" alt="Watch the film: what I built, and how"></a>
+</p>
+<p align="center">
+  <sub>The project in 78 seconds: the problem, the app, what I built and how. No sound.</sub>
+</p>
+
 ## What was hard, and how it was solved
 
 **Health data must never reach the wrong person.** Every table has row level security, so the database itself refuses other people's rows, even if the app has a bug. Files sit in private storage. A link to a file works once, for one minute, for its signed-in owner only.
@@ -79,4 +87,4 @@ Flutter with Riverpod and go_router · Supabase (PostgreSQL, Auth, Edge Function
 
 ---
 
-<sub>All people and records in the pictures and the film are invented. HealthMemory organizes information and does not replace a doctor. Name, design and pictures: all rights reserved.</sub>
+<sub>All people and records in the pictures and films are invented. HealthMemory organizes information and does not replace a doctor. Name, design and pictures: all rights reserved.</sub>
