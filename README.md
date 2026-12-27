@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="media/logo.png" width="96" alt="">
+  <img src="media/logo.png" width="96" alt="HealthMemory logo">
 </p>
 
 <h1 align="center">HealthMemory</h1>
@@ -77,15 +77,18 @@ The app was built by a team of two for a client. I was responsible for the backe
 
 ## Built with
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![Deno](https://img.shields.io/badge/Deno-000000?logo=deno&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
+| Part | Made with |
+|---|---|
+| **App** | Flutter and Dart, with Riverpod and go_router |
+| **Backend** | Supabase: PostgreSQL, accounts, and server functions in Deno |
+| **Files and website** | Cloudflare R2 and Workers |
+| **Emails** | Resend |
+| **Crash reports** | Firebase Crashlytics, without health data |
+| **Checks on every change** | GitHub Actions |
 
-Flutter with Riverpod and go_router · Supabase (PostgreSQL, Auth, Edge Functions) · Cloudflare R2 and Workers · Resend · Firebase Crashlytics
+## Who made this
+
+Backend, security tests, release and website by [Houssameddine Beradai](https://github.com/houbeer), in a team of two. I'm open to junior AI engineer roles and freelance projects: [LinkedIn](https://www.linkedin.com/in/beradai-houssam-6435ab300).
 
 ---
 
